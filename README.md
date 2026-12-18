@@ -15,8 +15,7 @@ Asistente de voz personal en Python diseñado para productividad, estudio y cont
 
 El módulo de seguimiento ocular (*eye tracker*) se mantiene en un repositorio independiente para mantener ambos proyectos limpios y desacoplados:
 
-* **Eye Tracker:** [Enlace al repositorio]([https://github.com/TU_USUARIO/TU_REPO_EYE_TRACKER](https://github.com/pablo-toca/Eye-Tracker))
-
+* **Eye Tracker:** [Enlace al repositorio](https://github.com/pablo-toca/Eye-Tracker)
 ## Estructura del proyecto
 
 ```text
