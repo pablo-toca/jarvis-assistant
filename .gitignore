@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Secretos y configuración local
+.env
+.env.*
+config_local.json
+secrets.json
+
+# Datos, caché y estado local de Jarvis
+*.log
+*.tmp
+*.wav
+*.mp3
+*.bin
+*.pkl
+*.npz
+*.csv
+!requirements.txt
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
