@@ -1,0 +1,35 @@
+# Núcleo de Jarvis (jarvis.py)
+customtkinter
+SpeechRecognition
+sounddevice
+pyautogui
+pyttsx3
+psutil
+google-genai
+
+# Gmail (OAuth)
+google-auth
+google-auth-oauthlib
+google-api-python-client
+
+# Identificación musical y búsqueda semántica
+numpy
+shazamio
+# soundcard   # Opcional: para reconocer audio interno del PC sin micrófono
+
+# Módulos extra (jarvis_plus, jarvis_study, jarvis_max, atención)
+edge-tts
+pypdf
+python-pptx
+python-docx
+pystray
+pillow
+send2trash
+ddgs
+icalendar
+recurring-ical-events
+opencv-python
+mediapipe
+
+# Pruebas unitarias
+pytest
