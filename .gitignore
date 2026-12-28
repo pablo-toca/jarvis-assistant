@@ -18,6 +18,17 @@ ENV/
 .env.*
 config_local.json
 secrets.json
+token.json
+credentials*.json
+client_secret*.json
+moodle_token.txt
+jarvis_data.json
+max_config.json
+study_config.json
+study_index.json
+study_embed_meta.json
+attention_live.json
+attention_ctl.json
 
 # Datos, caché y estado local de Jarvis
 *.log
@@ -45,3 +56,5 @@ htmlcov/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+
